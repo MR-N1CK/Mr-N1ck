@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🛡️ Prince Gaur
-### **Cybersecurity Professional &nbsp;|&nbsp; WAPT &nbsp;|&nbsp; Digital Forensics &nbsp;|&nbsp; Offensive & Defensive Tool Developer**
+### **Cybersecurity Practitioner &nbsp;|&nbsp; WAPT &nbsp;|&nbsp; Digital Forensics &nbsp;|&nbsp; Offensive & Defensive Tool Developer**
 
 <p align="center">
   <a href="https://linkedin.com/in/mr-n1ck/"><img src="https://img.shields.io/badge/LinkedIn-Prince%20Gaur-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
