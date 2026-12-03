@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🛡️ Prince Gaur
-### **VAPT Practitioner &nbsp;|&nbsp; Web & API Security &nbsp;|&nbsp; Network Assessment &nbsp;|&nbsp; Security Tooling**
+### **VAPT Practitioner &nbsp;|&nbsp; Web Security &nbsp;|&nbsp; Network Assessment &nbsp;|&nbsp; Security Tooling**
 
 <p align="center">
   <a href="https://linkedin.com/in/mr-n1ck/"><img src="https://img.shields.io/badge/LinkedIn-Prince%20Gaur-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -21,7 +21,7 @@
 
 Cybersecurity practitioner focused on **Vulnerability Assessment & Penetration Testing (VAPT)** across **web applications, APIs, and network infrastructure**, combining manual security testing with custom tool development in **Python, Go, and Bash**.
 
-- 🌐 **Application & API Security:** Manual and automated testing for **OWASP Top 10** and API vulnerabilities (SQLi, XSS, IDOR/BOLA, CSRF, SSRF, Broken Authentication, JWT/OAuth & Business Logic flaws) using **Burp Suite** and **Postman**.
+- 🌐 **Application Security:** Manual and automated testing for **OWASP Top 10** and API vulnerabilities (SQLi, XSS, IDOR/BOLA, CSRF, SSRF, Broken Authentication, JWT/OAuth & Business Logic flaws) using **Burp Suite** and **Postman**.
 - 📡 **Network & Host Assessment:** Reconnaissance, service enumeration, protocol & packet inspection (**Nmap**, **Wireshark**, TCP/IP, DNS, TLS SNI), and **Linux** endpoint compromise assessment.
 - 📝 **Reporting & Remediation:** Writing clear, reproducible Proof-of-Concept (PoC) findings, impact ratings, actionable remediation guidance, and performing verification retesting.
 
