@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🛡️ Prince Gaur
-### **VAPT Practitioner &nbsp;|&nbsp; Web Security &nbsp;|&nbsp;Ethical Hacker &nbsp;|&nbsp; Network Assessment &nbsp;|&nbsp; Security Tooling**
+### **VAPT Practitioner &nbsp;|&nbsp; Web Security &nbsp;|&nbsp; Ethical Hacker &nbsp;|&nbsp; Network Assessment &nbsp;|&nbsp; Security Tooling**
 
 <p align="center">
   <a href="https://linkedin.com/in/mr-n1ck/"><img src="https://img.shields.io/badge/LinkedIn-Prince%20Gaur-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
