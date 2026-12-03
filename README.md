@@ -19,7 +19,7 @@
 
 ## 👨‍💻 About Me
 
-Cybersecurity practitioner focused on **Vulnerability Assessment & Penetration Testing (VAPT)** across **web applications, APIs, and network infrastructure**, combining manual security testing with custom tool development in **Python, Go, and Bash**.
+Cybersecurity practitioner focused on **Vulnerability Assessment & Penetration Testing (VAPT)** across **web applications, APIs, and network infrastructure**, combining manual security testing with custom tool development in **Python , and Bash**.
 
 - 🌐 **Application Security:** Manual and automated testing for **OWASP Top 10** and API vulnerabilities (SQLi, XSS, IDOR/BOLA, CSRF, SSRF, Broken Authentication, JWT/OAuth & Business Logic flaws) using **Burp Suite** and **Postman**.
 - 📡 **Network & Host Assessment:** Reconnaissance, service enumeration, protocol & packet inspection (**Nmap**, **Wireshark**, TCP/IP, DNS, TLS SNI), and **Linux** endpoint compromise assessment.
@@ -73,7 +73,6 @@ Cybersecurity practitioner focused on **Vulnerability Assessment & Penetration T
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
