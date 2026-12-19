@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="960" height="250" role="img" aria-label="Technical Arsenal: OWASP Top 10, Burp Suite, Nmap, Wireshark, Metasploit, PCAP Analysis, Python, Bash, SQL, Kali Linux, Linux, Git and GitHub">
+  <defs>
+    <linearGradient id="sBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1425"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="violetBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="cyanBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left panel: VAPT & Security Tooling -->
+  <g transform="translate(8 8)">
+    <rect width="464" height="234" rx="16" fill="url(#sBg)" stroke="#334155" stroke-width="1"/>
+    <rect x="0" y="0" width="464" height="3" rx="1.5" fill="url(#violetBar)"/>
+    <text x="24" y="38" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.6">VAPT &amp; SECURITY TOOLING</text>
+    <line x1="24" y1="52" x2="440" y2="52" stroke="#1E293B" stroke-width="1"/>
+
+  <g transform="translate(24 72)">
+    <rect width="198" height="38" rx="10" fill="#0B1120" stroke="#2A3655" stroke-width="1"/>
+    <circle cx="18" cy="19" r="4.5" fill="#8B5CF6">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="23.5" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600">OWASP Top 10</text>
+  </g>
+  <g transform="translate(238 72)">
+    <rect width="202" height="38" rx="10" fill="#0B1120" stroke="#2A3655" stroke-width="1"/>
+    <circle cx="18" cy="19" r="4.5" fill="#F97316">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="23.5" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600">Burp Suite</text>
+  </g>
+  <g transform="translate(24 122)">
+    <rect width="198" height="38" rx="10" fill="#0B1120" stroke="#2A3655" stroke-width="1"/>
+    <circle cx="18" cy="19" r="4.5" fill="#38BDF8">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="23.5" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600">Nmap</text>
+  </g>
+  <g transform="translate(238 122)">
+    <rect width="202" height="38" rx="10" fill="#0B1120" stroke="#2A3655" stroke-width="1"/>
+    <circle cx="18" cy="19" r="4.5" fill="#22D3EE">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="23.5" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600">Wireshark</text>
+  </g>
+  <g transform="translate(24 172)">
+    <rect width="198" height="38" rx="10" fill="#0B1120" stroke="#2A3655" stroke-width="1"/>
+    <circle cx="18" cy="19" r="4.5" fill="#6366F1">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" begin="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="23.5" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600">Metasploit</text>
+  </g>
+  <g transform="translate(238 172)">
+    <rect width="202" height="38" rx="10" fill="#0B1120" stroke="#2A3655" stroke-width="1"/>
+    <circle cx="18" cy="19" r="4.5" fill="#A78BFA">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" begin="2.0s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="23.5" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600">PCAP Analysis</text>
+  </g>
+  </g>
+
+  <!-- Right panel: Scripting, Engineering & Systems -->
+  <g transform="translate(488 8)">
+    <rect width="464" height="234" rx="16" fill="url(#sBg)" stroke="#334155" stroke-width="1"/>
+    <rect x="0" y="0" width="464" height="3" rx="1.5" fill="url(#cyanBar)"/>
+    <text x="24" y="38" fill="#67E8F9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.6">SCRIPTING &amp; SYSTEMS</text>
+    <line x1="24" y1="52" x2="440" y2="52" stroke="#1E293B" stroke-width="1"/>
+
+  <g transform="translate(24 72)">
+    <rect width="198" height="38" rx="10" fill="#0B1120" stroke="#2A3655" stroke-width="1"/>
+    <circle cx="18" cy="19" r="4.5" fill="#38BDF8">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" begin="0.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="23.5" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600">Python</text>
+  </g>
+  <g transform="translate(238 72)">
+    <rect width="202" height="38" rx="10" fill="#0B1120" stroke="#2A3655" stroke-width="1"/>
+    <circle cx="18" cy="19" r="4.5" fill="#10B981">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="23.5" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600">Bash</text>
+  </g>
+  <g transform="translate(24 122)">
+    <rect width="198" height="38" rx="10" fill="#0B1120" stroke="#2A3655" stroke-width="1"/>
+    <circle cx="18" cy="19" r="4.5" fill="#60A5FA">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" begin="1.0s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="23.5" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600">SQL</text>
+  </g>
+  <g transform="translate(238 122)">
+    <rect width="202" height="38" rx="10" fill="#0B1120" stroke="#2A3655" stroke-width="1"/>
+    <circle cx="18" cy="19" r="4.5" fill="#22D3EE">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" begin="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="23.5" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600">Kali Linux</text>
+  </g>
+  <g transform="translate(24 172)">
+    <rect width="198" height="38" rx="10" fill="#0B1120" stroke="#2A3655" stroke-width="1"/>
+    <circle cx="18" cy="19" r="4.5" fill="#FACC15">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" begin="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="23.5" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600">Linux</text>
+  </g>
+  <g transform="translate(238 172)">
+    <rect width="202" height="38" rx="10" fill="#0B1120" stroke="#2A3655" stroke-width="1"/>
+    <circle cx="18" cy="19" r="4.5" fill="#F43F5E">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" begin="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="23.5" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600">Git &amp; GitHub</text>
+  </g>
+  </g>
+</svg>

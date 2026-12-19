@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 164" width="960" height="164" role="img" aria-label="120+ PortSwigger Web Security Academy Labs, 70+ TryHackMe Labs, and Read-Only Open Source Security Tooling">
+  <defs>
+    <linearGradient id="mBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="bar3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: PortSwigger -->
+  <g transform="translate(8 8)">
+    <rect width="304" height="148" rx="16" fill="url(#mBg)" stroke="#334155" stroke-width="1"/>
+    <rect x="0" y="0" width="304" height="3" rx="1.5" fill="url(#bar1)"/>
+    <text x="24" y="34" fill="#FDBA74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">PORTSWIGGER ACADEMY</text>
+    <text x="24" y="84" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800">120+</text>
+    <text x="140" y="80" fill="#94A3B8" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Web Labs</text>
+    <text x="24" y="110" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">SQLi · XSS · SSRF · IDOR · OAuth · JWT</text>
+    <rect x="24" y="126" width="256" height="5" rx="2.5" fill="#1E293B"/>
+    <rect x="24" y="126" width="218" height="5" rx="2.5" fill="url(#bar1)">
+      <animate attributeName="width" values="180;224;180" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Card 2: TryHackMe -->
+  <g transform="translate(328 8)">
+    <rect width="304" height="148" rx="16" fill="url(#mBg)" stroke="#334155" stroke-width="1"/>
+    <rect x="0" y="0" width="304" height="3" rx="1.5" fill="url(#bar2)"/>
+    <text x="24" y="34" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">TRYHACKME</text>
+    <text x="24" y="84" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800">70+</text>
+    <text x="114" y="80" fill="#94A3B8" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Rooms Done</text>
+    <text x="24" y="110" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Web · PrivEsc · AD · Linux · DFIR Triage</text>
+    <rect x="24" y="126" width="256" height="5" rx="2.5" fill="#1E293B"/>
+    <rect x="24" y="126" width="186" height="5" rx="2.5" fill="url(#bar2)">
+      <animate attributeName="width" values="160;204;160" dur="5.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Card 3: Focus & Practice -->
+  <g transform="translate(648 8)">
+    <rect width="304" height="148" rx="16" fill="url(#mBg)" stroke="#334155" stroke-width="1"/>
+    <rect x="0" y="0" width="304" height="3" rx="1.5" fill="url(#bar3)"/>
+    <text x="24" y="34" fill="#67E8F9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">PUBLIC SECURITY ENGINE</text>
+    <text x="24" y="84" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800">Aether</text>
+    <circle cx="174" cy="70" r="5" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="187" y="74" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600">OPEN SOURCE</text>
+    <text x="24" y="110" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Read-only Linux DFIR · YARA-X · MITRE</text>
+    <rect x="24" y="126" width="256" height="5" rx="2.5" fill="#1E293B"/>
+    <rect x="24" y="126" width="256" height="5" rx="2.5" fill="url(#bar3)">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
