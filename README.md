@@ -1,60 +1,66 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Prince Gaur (MR-N1CK) — Web application security, VAPT, digital forensics, and security tooling." />
+  <img src="./assets/header.svg" width="100%" alt="Prince Gaur // MR-N1CK — Web Application Security, VAPT, Digital Forensics, and Security Tooling." />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mr-n1ck/"><img src="https://img.shields.io/badge/LinkedIn-Prince%20Gaur-6366F1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/MR-N1CK"><img src="https://img.shields.io/badge/GitHub-MR--N1CK-0F172A?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub" /></a>
-  <a href="https://github.com/MR-N1CK/Aether"><img src="https://img.shields.io/badge/Featured-Aether-8B5CF6?style=for-the-badge&logo=linux&logoColor=white" alt="Aether Repository" /></a>
-  <a href="mailto:princegaur00001@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Prince Gaur" /></a>
+  <a href="https://www.linkedin.com/in/mr-n1ck/"><img src="https://img.shields.io/badge/LINKEDIN-PRINCE%20GAUR-FF2E97?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0620" alt="LinkedIn" /></a>
+  <a href="https://github.com/MR-N1CK"><img src="https://img.shields.io/badge/GITHUB-MR--N1CK-9D4EDD?style=for-the-badge&logo=github&logoColor=00F5D4&labelColor=0B0620" alt="GitHub" /></a>
+  <a href="https://github.com/MR-N1CK/Aether"><img src="https://img.shields.io/badge/FEATURED-AETHER-00F5D4?style=for-the-badge&logo=linux&logoColor=0B0620&labelColor=0B0620" alt="Aether Repository" /></a>
+  <a href="mailto:princegaur00001@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-FFBE0B?style=for-the-badge&logo=gmail&logoColor=0B0620&labelColor=0B0620" alt="Email Prince Gaur" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mr-N1ck&label=PROFILE+VIEWS&color=6366f1&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Mr-N1ck&label=PROFILE+VIEWS&color=ff2e97&labelColor=0b0620&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <p align="center">
-  <a href="#-whoami">About</a> &nbsp; · &nbsp;
-  <a href="#-tech-arsenal">Arsenal</a> &nbsp; · &nbsp;
-  <a href="#-featured-project">Project</a> &nbsp; · &nbsp;
-  <a href="#-how-i-work">Workflow</a> &nbsp; · &nbsp;
-  <a href="#-lets-build-something-meaningful">Connect</a>
+  <img src="./assets/divider.svg" width="100%" alt="" />
 </p>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<p align="center">
+  <img src="./assets/title-whoami.svg" width="100%" alt="whoami" />
+</p>
 
-### ⚡ whoami
+<p align="center">
+  <img src="./assets/whoami.svg" width="100%" alt="Prince Gaur (MR-N1CK) — India. Focus: Web application security & VAPT (OWASP Top 10), Digital forensics & network traffic analysis, Python, Bash, and Linux security tooling. Approach: Observe → Investigate → Build → Improve." />
+</p>
 
-```yaml
-name: Prince Gaur
-handle: MR-N1CK
-location: India
-focus:
-  - Web application security & VAPT (OWASP Top 10)
-  - Digital forensics & network traffic analysis
-  - Python, Bash, and Linux security tooling
-approach: Observe → investigate → build → improve
-```
+<p align="center">
+  <img src="./assets/milestones.svg" width="100%" alt="120+ PortSwigger Web Security Academy Labs, 70+ TryHackMe Rooms, and Aether open-source Linux DFIR engine." />
+</p>
 
-I explore how systems behave, investigate the evidence they leave behind, and build practical, read-only tooling that makes security problems easier to understand.
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
-- **Application Security:** Manual and structured testing for **OWASP Top 10** and API vulnerabilities (SQLi, XSS, IDOR/BOLA, CSRF, SSRF, Broken Authentication, JWT/OAuth, and business logic flaws) using **Burp Suite**.
-- **Network & Host Assessment:** Reconnaissance, service enumeration, protocol & PCAP inspection (**Nmap**, **Wireshark**, TCP/IP, DNS, TLS), and **Linux** endpoint compromise assessment.
-- **Reporting & Remediation:** Writing clear, reproducible PoC findings with realistic impact ratings, remediation steps, and verification retesting.
+<p align="center">
+  <img src="./assets/title-arsenal.svg" width="100%" alt="Tech Arsenal" />
+</p>
 
-<img src="./assets/milestones.svg" width="100%" alt="120+ PortSwigger Web Security Academy Labs, 70+ TryHackMe Rooms, and Aether open-source Linux DFIR engine." />
+<p align="center">
+  <img src="./assets/stack.svg" width="100%" alt="VAPT and Security Tooling: OWASP Top 10, Burp Suite, Nmap, Wireshark, Metasploit, PCAP Analysis. Scripting and Systems: Python, Bash, SQL, Kali Linux, Linux, Git and GitHub." />
+</p>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<p align="center">
+  <img src="https://img.shields.io/badge/OWASP_TOP_10-FF2E97?style=flat-square&logo=owasp&logoColor=white" alt="OWASP Top 10" />
+  <img src="https://img.shields.io/badge/BURP_SUITE-FF7B00?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/NMAP-00BBF9?style=flat-square&logo=nmap&logoColor=0B0620" alt="Nmap" />
+  <img src="https://img.shields.io/badge/WIRESHARK-00F5D4?style=flat-square&logo=wireshark&logoColor=0B0620" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/METASPLOIT-9D4EDD?style=flat-square&logo=metasploit&logoColor=white" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/PYTHON-3A86FF?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/BASH-00E676?style=flat-square&logo=gnubash&logoColor=0B0620" alt="Bash" />
+  <img src="https://img.shields.io/badge/KALI_LINUX-00F5D4?style=flat-square&logo=kalilinux&logoColor=0B0620" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/LINUX-FFBE0B?style=flat-square&logo=linux&logoColor=0B0620" alt="Linux" />
+  <img src="https://img.shields.io/badge/GIT-FF2E97?style=flat-square&logo=git&logoColor=white" alt="Git" />
+</p>
 
-### ⚒ Tech arsenal
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
-<img src="./assets/stack.svg" width="100%" alt="VAPT and Security Tooling: OWASP Top 10, Burp Suite, Nmap, Wireshark, Metasploit, PCAP Analysis. Scripting and Systems: Python, Bash, SQL, Kali Linux, Linux, Git and GitHub." />
-
-<p align="center"><sub>OWASP methodology &nbsp; · &nbsp; PCAP analysis &nbsp; · &nbsp; Automation &nbsp; · &nbsp; Structured VAPT reporting</sub></p>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-### 🚀 Featured project
+<p align="center">
+  <img src="./assets/title-project.svg" width="100%" alt="Featured Project" />
+</p>
 
 <table>
 <tr>
@@ -64,33 +70,29 @@ I explore how systems behave, investigate the evidence they leave behind, and bu
 </table>
 
 <p align="center">
-  <sub>Only publicly available repositories are featured above · <a href="https://github.com/MR-N1CK/Aether"><strong>Aether Source ↗</strong></a></sub>
+  <img src="./assets/divider.svg" width="100%" alt="" />
 </p>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-### 🔎 How I work
-
-<img src="./assets/workflow.svg" width="100%" alt="Four-phase methodology: Observe, Investigate, Build, Improve." />
-
-### 🌱 Beyond the code
-
-- Sharpening offensive and defensive fundamentals through **PortSwigger Web Security Academy** and **TryHackMe**.
-- Connecting offensive testing intuition with defensive Linux engineering and digital forensics.
-- Focused on inspectable tools, clear documentation, responsible disclosure, and meaningful collaboration.
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-### 🤝 Let's build something meaningful
-
-Have a security tool idea, a project to collaborate on, or an opportunity to discuss?
+<p align="center">
+  <img src="./assets/title-workflow.svg" width="100%" alt="How I Work" />
+</p>
 
 <p align="center">
-  <a href="mailto:princegaur00001@gmail.com"><strong>Email me ↗</strong></a>
-  &nbsp;&nbsp; · &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/mr-n1ck/"><strong>LinkedIn ↗</strong></a>
-  &nbsp;&nbsp; · &nbsp;&nbsp;
-  <a href="https://github.com/MR-N1CK"><strong>GitHub ↗</strong></a>
+  <img src="./assets/workflow.svg" width="100%" alt="Four-phase methodology: Observe, Investigate, Build, Improve." />
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
+  <img src="./assets/title-connect.svg" width="100%" alt="Let's Connect" />
+</p>
+
+<p align="center">
+  <a href="mailto:princegaur00001@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-princegaur00001%40gmail.com-FF2E97?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B0620" alt="Email me" /></a>
+  <a href="https://www.linkedin.com/in/mr-n1ck/"><img src="https://img.shields.io/badge/LINKEDIN-%2Fin%2Fmr--n1ck-00F5D4?style=for-the-badge&logo=linkedin&logoColor=0B0620&labelColor=0B0620" alt="LinkedIn" /></a>
+  <a href="https://github.com/MR-N1CK"><img src="https://img.shields.io/badge/GITHUB-%40MR--N1CK-FFBE0B?style=for-the-badge&logo=github&logoColor=0B0620&labelColor=0B0620" alt="GitHub" /></a>
 </p>
 
 <p align="center">

@@ -1,35 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 112" width="960" height="112" role="img" aria-label="Security research and testing performed with authorization">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 132" width="960" height="132" role="img" aria-label="Observe, Investigate, Build, Improve — Authorized security research and testing">
   <defs>
-    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0.45"/>
+    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2E97" stop-opacity="0.85"/>
+      <stop offset="35%" stop-color="#9D4EDD" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#00F5D4" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FFBE0B" stop-opacity="0.85"/>
     </linearGradient>
-    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.95"/>
-      <stop offset="50%" stop-color="#1E1B4B" stop-opacity="0.92"/>
-      <stop offset="100%" stop-color="#082F49" stop-opacity="0.95"/>
+    <linearGradient id="fWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E0833" stop-opacity="0.92"/>
+      <stop offset="50%" stop-color="#091C36" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#072A2B" stop-opacity="0.92"/>
     </linearGradient>
-    <clipPath id="fClip">
-      <rect x="0" y="0" width="960" height="112" rx="16"/>
+    <filter id="fGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="fc">
+      <rect x="0" y="0" width="960" height="132" rx="18"/>
     </clipPath>
   </defs>
-
-  <g clip-path="url(#fClip)">
-    <rect width="960" height="112" fill="#070B14"/>
-    <path fill="url(#wave1)" d="M0,48 C200,12 360,84 560,48 C740,14 860,64 960,38 L960,112 L0,112 Z">
-      <animate attributeName="d" dur="8s" repeatCount="indefinite"
-        values="M0,48 C200,12 360,84 560,48 C740,14 860,64 960,38 L960,112 L0,112 Z;
-                M0,36 C220,76 380,10 580,44 C760,76 860,18 960,46 L960,112 L0,112 Z;
-                M0,48 C200,12 360,84 560,48 C740,14 860,64 960,38 L960,112 L0,112 Z"/>
+  <g clip-path="url(#fc)">
+    <rect width="960" height="132" fill="#05030F"/>
+    <path fill="url(#fWave1)" d="M0,48 C200,4 360,92 560,44 C760,0 860,72 960,36 L960,132 L0,132 Z" filter="url(#fGlow)">
+      <animate attributeName="d" dur="6.5s" repeatCount="indefinite"
+        values="M0,48 C200,4 360,92 560,44 C760,0 860,72 960,36 L960,132 L0,132 Z;
+                M0,30 C220,84 400,8 600,52 C780,90 870,16 960,48 L960,132 L0,132 Z;
+                M0,48 C200,4 360,92 560,44 C760,0 860,72 960,36 L960,132 L0,132 Z"/>
     </path>
-    <path fill="url(#wave2)" d="M0,62 C220,90 400,26 620,62 C780,88 880,44 960,58 L960,112 L0,112 Z">
-      <animate attributeName="d" dur="10s" repeatCount="indefinite"
-        values="M0,62 C220,90 400,26 620,62 C780,88 880,44 960,58 L960,112 L0,112 Z;
-                M0,52 C240,26 420,92 640,54 C790,30 880,78 960,50 L960,112 L0,112 Z;
-                M0,62 C220,90 400,26 620,62 C780,88 880,44 960,58 L960,112 L0,112 Z"/>
+    <path fill="url(#fWave2)" d="M0,66 C220,104 420,24 640,66 C800,96 890,46 960,60 L960,132 L0,132 Z">
+      <animate attributeName="d" dur="8.2s" repeatCount="indefinite"
+        values="M0,66 C220,104 420,24 640,66 C800,96 890,46 960,60 L960,132 L0,132 Z;
+                M0,52 C240,22 440,100 660,54 C810,24 890,88 960,50 L960,132 L0,132 Z;
+                M0,66 C220,104 420,24 640,66 C800,96 890,46 960,60 L960,132 L0,132 Z"/>
     </path>
-    <text x="480" y="76" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="1.2">OBSERVE  ·  INVESTIGATE  ·  BUILD  ·  IMPROVE</text>
-    <text x="480" y="96" text-anchor="middle" fill="#94A3B8" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11">All security research and testing performed strictly with authorization.</text>
+    <text x="480" y="90" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="800" letter-spacing="2.2" filter="url(#fGlow)">OBSERVE  ·  INVESTIGATE  ·  BUILD  ·  IMPROVE</text>
+    <text x="480" y="114" text-anchor="middle" fill="#A7F3D0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">All security research and testing performed strictly with authorization.</text>
   </g>
 </svg>
