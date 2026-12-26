@@ -32,7 +32,7 @@
                 M0,52 C240,22 440,100 660,54 C810,24 890,88 960,50 L960,132 L0,132 Z;
                 M0,66 C220,104 420,24 640,66 C800,96 890,46 960,60 L960,132 L0,132 Z"/>
     </path>
-    <text x="480" y="90" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="800" letter-spacing="2.2" filter="url(#fGlow)">OBSERVE  ·  INVESTIGATE  ·  BUILD  ·  IMPROVE</text>
+    <text x="480" y="90" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="800" letter-spacing="2.2">OBSERVE  ·  INVESTIGATE  ·  BUILD  ·  IMPROVE</text>
     <text x="480" y="114" text-anchor="middle" fill="#FCA5A5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">All security research and testing performed strictly with authorization.</text>
   </g>
 </svg>

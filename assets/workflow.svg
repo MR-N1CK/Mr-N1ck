@@ -25,28 +25,28 @@
     <rect width="210" height="114" rx="16" fill="#080406" stroke="#FF1E38" stroke-width="1.8"/>
     <rect x="0" y="0" width="210" height="4" rx="2" fill="#FF1E38" filter="url(#wfGlow)"/>
     <text x="18" y="32" fill="#FCA5A5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="800" letter-spacing="1.6">PHASE 01</text>
-    <text x="18" y="64" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="900" filter="url(#wfGlow)">Observe</text>
+    <text x="18" y="64" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="900">Observe</text>
     <text x="18" y="90" fill="#F4F4F5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12">Map systems &amp; trust bounds</text>
   </g>
   <g transform="translate(254 16)">
     <rect width="210" height="114" rx="16" fill="#080406" stroke="#FFFFFF" stroke-width="1.8"/>
     <rect x="0" y="0" width="210" height="4" rx="2" fill="#FFFFFF" filter="url(#wfGlow)"/>
     <text x="18" y="32" fill="#FCA5A5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="800" letter-spacing="1.6">PHASE 02</text>
-    <text x="18" y="64" fill="#FF4D6D" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="900" filter="url(#wfGlow)">Investigate</text>
+    <text x="18" y="64" fill="#FF4D6D" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="900">Investigate</text>
     <text x="18" y="90" fill="#F4F4F5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12">Follow evidence &amp; validate</text>
   </g>
   <g transform="translate(502 16)">
     <rect width="210" height="114" rx="16" fill="#080406" stroke="#FF1E38" stroke-width="1.8"/>
     <rect x="0" y="0" width="210" height="4" rx="2" fill="#FF1E38" filter="url(#wfGlow)"/>
     <text x="18" y="32" fill="#FCA5A5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="800" letter-spacing="1.6">PHASE 03</text>
-    <text x="18" y="64" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="900" filter="url(#wfGlow)">Build</text>
+    <text x="18" y="64" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="900">Build</text>
     <text x="18" y="90" fill="#F4F4F5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12">Craft sharp security tools</text>
   </g>
   <g transform="translate(750 16)">
     <rect width="210" height="114" rx="16" fill="#080406" stroke="#FFFFFF" stroke-width="1.8"/>
     <rect x="0" y="0" width="210" height="4" rx="2" fill="#FFFFFF" filter="url(#wfGlow)"/>
     <text x="18" y="32" fill="#FCA5A5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="800" letter-spacing="1.6">PHASE 04</text>
-    <text x="18" y="64" fill="#FF1E38" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="900" filter="url(#wfGlow)">Improve</text>
+    <text x="18" y="64" fill="#FF1E38" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="900">Improve</text>
     <text x="18" y="90" fill="#F4F4F5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12">Document, report &amp; harden</text>
   </g>
 </svg>

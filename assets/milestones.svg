@@ -29,7 +29,7 @@
     <rect width="304" height="170" rx="18" fill="url(#mc1)" stroke="url(#gRedWhite)" stroke-width="1.8"/>
     <rect x="0" y="0" width="304" height="4" rx="2" fill="url(#gRedWhite)" filter="url(#mGlow)"/>
     <text x="22" y="34" fill="#FCA5A5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="800" letter-spacing="1.4">PORTSWIGGER ACADEMY</text>
-    <text x="22" y="96" fill="url(#gWhiteRed)" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="900" filter="url(#mGlow)">120+</text>
+    <text x="22" y="96" fill="url(#gWhiteRed)" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="900">120+</text>
     <text x="22" y="124" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Web Security Labs Completed</text>
     <text x="22" y="148" fill="#E4E4E7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5">SQLi · XSS · SSRF · IDOR · JWT</text>
     <g transform="translate(248 82)">
@@ -46,7 +46,7 @@
     <rect width="304" height="170" rx="18" fill="url(#mc2)" stroke="url(#gWhiteRed)" stroke-width="1.8"/>
     <rect x="0" y="0" width="304" height="4" rx="2" fill="url(#gWhiteRed)" filter="url(#mGlow)"/>
     <text x="22" y="34" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="800" letter-spacing="1.4">TRYHACKME</text>
-    <text x="22" y="96" fill="url(#gRedWhite)" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="900" filter="url(#mGlow)">70+</text>
+    <text x="22" y="96" fill="url(#gRedWhite)" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="900">70+</text>
     <text x="22" y="124" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Hands-On Rooms Completed</text>
     <text x="22" y="148" fill="#FCA5A5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5">Web · PrivEsc · AD · Linux · DFIR</text>
     <g transform="translate(248 82)">
@@ -63,7 +63,7 @@
     <rect width="304" height="170" rx="18" fill="url(#mc3)" stroke="url(#gCrimson)" stroke-width="1.8"/>
     <rect x="0" y="0" width="304" height="4" rx="2" fill="url(#gCrimson)" filter="url(#mGlow)"/>
     <text x="22" y="34" fill="#FF4D6D" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="800" letter-spacing="1.4">PUBLIC SECURITY ENGINE</text>
-    <text x="22" y="94" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="900" filter="url(#mGlow)">Aether</text>
+    <text x="22" y="94" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="900">Aether</text>
     <text x="22" y="124" fill="#FCA5A5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Open-Source Threat Hunting</text>
     <text x="22" y="148" fill="#E4E4E7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5">Read-Only · YARA-X · MITRE</text>
     <g transform="translate(248 82)">

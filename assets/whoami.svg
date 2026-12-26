@@ -48,7 +48,7 @@
 
     <text x="0" y="30" fill="#71717A">02</text>
     <text x="36" y="30" fill="#FF2A4B" font-weight="700">handle:</text>
-    <text x="114" y="30" fill="#FFFFFF" font-weight="800" filter="url(#wNeon)">MR-N1CK</text>
+    <text x="114" y="30" fill="#FFFFFF" font-weight="800">MR-N1CK</text>
 
     <text x="0" y="60" fill="#71717A">03</text>
     <text x="36" y="60" fill="#FF2A4B" font-weight="700">location:</text>
@@ -87,7 +87,7 @@
       <circle r="48" fill="none" stroke="#FFFFFF" stroke-opacity="0.4" stroke-dasharray="10 8">
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="11s" repeatCount="indefinite"/>
       </circle>
-      <text x="0" y="9" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="24" font-weight="900" filter="url(#wNeon)">N1</text>
+      <text x="0" y="9" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="24" font-weight="900">N1</text>
     </g>
 
     <!-- Red & White Spectrum Equalizer -->
