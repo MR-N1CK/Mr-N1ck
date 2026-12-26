@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 318" width="960" height="318" role="img" aria-label="whoami: Prince Gaur, Handle MR-N1CK, Location India, Focus on Web App Security, VAPT, Digital Forensics, Network Traffic Analysis, Offensive and Defensive Security Tooling">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 318" width="960" height="318" role="img" aria-label="whoami: Prince Gaur, Handle MR-N1CK, Location India, Focus on Web App Security, VAPT, Offensive and Defensive Security Tooling, Network Security and Linux Hardening">
   <defs>
     <linearGradient id="wBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#050304"/>
@@ -63,11 +63,11 @@
 
     <text x="0" y="148" fill="#71717A">06</text>
     <text x="58" y="148" fill="#FFFFFF" font-weight="800">▸</text>
-    <text x="78" y="148" fill="#F4F4F5">Digital forensics &amp; network traffic analysis</text>
+    <text x="78" y="148" fill="#F4F4F5">Offensive &amp; defensive security tooling (Python, Bash)</text>
 
     <text x="0" y="176" fill="#71717A">07</text>
     <text x="58" y="176" fill="#FF4D6D" font-weight="800">▸</text>
-    <text x="78" y="176" fill="#F4F4F5">Offensive &amp; defensive tooling (Python, Bash, Linux)</text>
+    <text x="78" y="176" fill="#F4F4F5">Network security, Linux hardening &amp; threat detection</text>
 
     <text x="0" y="210" fill="#71717A">08</text>
     <text x="36" y="210" fill="#FF1E38" font-weight="700">approach:</text>

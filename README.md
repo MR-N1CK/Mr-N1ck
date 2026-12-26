@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Prince Gaur // MR-N1CK — Web Application Security, VAPT, Digital Forensics, and Offensive and Defensive Security Tooling." />
+  <img src="./assets/header.svg" width="100%" alt="Prince Gaur // MR-N1CK — Web Application Security, VAPT, and Offensive and Defensive Security Tooling." />
 </p>
 
 <p align="center">
@@ -22,11 +22,23 @@
 </p>
 
 <p align="center">
-  <img src="./assets/whoami.svg" width="100%" alt="Prince Gaur (MR-N1CK) — India. Focus: Web application security & VAPT (OWASP Top 10), Digital forensics & network traffic analysis, Offensive & defensive tooling (Python, Bash, Linux). Approach: Observe → Investigate → Build → Improve." />
+  <img src="./assets/whoami.svg" width="100%" alt="Prince Gaur (MR-N1CK) — India. Focus: Web application security & VAPT (OWASP Top 10), Offensive & defensive security tooling (Python, Bash), Network security, Linux hardening & threat detection. Approach: Observe → Investigate → Build → Improve." />
 </p>
 
 <p align="center">
   <img src="./assets/milestones.svg" width="100%" alt="120+ PortSwigger Web Security Academy Labs, 70+ TryHackMe Rooms, and Aether open-source Linux DFIR engine." />
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
+  <img src="./assets/title-certs.svg" width="100%" alt="Certifications" />
+</p>
+
+<p align="center">
+  <img src="./assets/certs.svg" width="100%" alt="M Cyber Academy Certifications (Dec 2026): Ethical Hacking Course, Networking Administrative Course, Linux Administrative Course, Python Programming Essentials, Advanced Penetration Testing, Web Application Penetration Testing, Digital Forensics." />
 </p>
 
 <p align="center">
