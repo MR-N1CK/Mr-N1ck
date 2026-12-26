@@ -38,7 +38,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="VAPT and Security Tooling: OWASP Top 10, Burp Suite, Nmap, Wireshark, Metasploit, PCAP Analysis. Scripting and Systems: Python, Bash, SQL, Kali Linux, Linux, Git and GitHub." />
+  <img src="./assets/stack.svg" width="100%" alt="VAPT and Security Tooling: OWASP Top 10, Burp Suite, Nmap, Wireshark, Metasploit, Offensive &amp; Defensive Security Tooling. Scripting and Systems: Python, Bash, SQL, Kali Linux, Linux, Git and GitHub." />
 </p>
 
 <p align="center">

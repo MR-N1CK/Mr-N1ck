@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 278" width="960" height="278" role="img" aria-label="Technical Arsenal: OWASP Top 10, Burp Suite, Nmap, Wireshark, Metasploit, PCAP Analysis, Python, Bash, SQL, Kali Linux, Linux, Git and GitHub">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 278" width="960" height="278" role="img" aria-label="Technical Arsenal: OWASP Top 10, Burp Suite, Nmap, Wireshark, Metasploit, Offensive &amp; Defensive Security Tooling, Python, Bash, SQL, Kali Linux, Linux, Git and GitHub">
   <defs>
     <linearGradient id="stBg1" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#190829"/><stop offset="100%" stop-color="#0A0618"/>
@@ -71,7 +71,7 @@
     <circle cx="24" cy="22" r="5" fill="#FF8FAB" filter="url(#sGlow)">
       <animate attributeName="opacity" values="0.6;1;0.6" dur="2.8s" begin="1.5s" repeatCount="indefinite"/>
     </circle>
-    <text x="40" y="27" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700">PCAP Analysis</text>
+    <text x="40" y="27" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700">Security Tooling</text>
   </g>
   </g>
 

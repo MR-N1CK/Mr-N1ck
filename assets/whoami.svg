@@ -68,7 +68,7 @@
 
     <text x="0" y="176" fill="#64748B">07</text>
     <text x="58" y="176" fill="#FFBE0B" font-weight="700">▸</text>
-    <text x="78" y="176" fill="#E2E8F0">Python, Bash, and Linux security tooling</text>
+    <text x="78" y="176" fill="#E2E8F0">Offensive &amp; defensive tooling (Python, Bash, Linux)</text>
 
     <text x="0" y="210" fill="#64748B">08</text>
     <text x="36" y="210" fill="#00E676" font-weight="700">approach:</text>
