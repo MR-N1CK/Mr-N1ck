@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Prince Gaur // MR-N1CK — Web Application Security, VAPT, Digital Forensics, and Security Tooling." />
+  <img src="./assets/header.svg" width="100%" alt="Prince Gaur // MR-N1CK — Web Application Security, VAPT, Digital Forensics, and Offensive and Defensive Security Tooling." />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mr-n1ck/"><img src="https://img.shields.io/badge/LINKEDIN-PRINCE%20GAUR-FF2E97?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0620" alt="LinkedIn" /></a>
-  <a href="https://github.com/MR-N1CK"><img src="https://img.shields.io/badge/GITHUB-MR--N1CK-9D4EDD?style=for-the-badge&logo=github&logoColor=00F5D4&labelColor=0B0620" alt="GitHub" /></a>
-  <a href="https://github.com/MR-N1CK/Aether"><img src="https://img.shields.io/badge/FEATURED-AETHER-00F5D4?style=for-the-badge&logo=linux&logoColor=0B0620&labelColor=0B0620" alt="Aether Repository" /></a>
-  <a href="mailto:princegaur00001@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-FFBE0B?style=for-the-badge&logo=gmail&logoColor=0B0620&labelColor=0B0620" alt="Email Prince Gaur" /></a>
+  <a href="https://www.linkedin.com/in/mr-n1ck/"><img src="https://img.shields.io/badge/LINKEDIN-PRINCE%20GAUR-FF1E38?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080406" alt="LinkedIn" /></a>
+  <a href="https://github.com/MR-N1CK"><img src="https://img.shields.io/badge/GITHUB-MR--N1CK-FFFFFF?style=for-the-badge&logo=github&logoColor=FF1E38&labelColor=080406" alt="GitHub" /></a>
+  <a href="https://github.com/MR-N1CK/Aether"><img src="https://img.shields.io/badge/FEATURED-AETHER-DC143C?style=for-the-badge&logo=linux&logoColor=white&labelColor=080406" alt="Aether Repository" /></a>
+  <a href="mailto:princegaur00001@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-FFFFFF?style=for-the-badge&logo=gmail&logoColor=080406&labelColor=990F22" alt="Email Prince Gaur" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mr-N1ck&label=PROFILE+VIEWS&color=ff2e97&labelColor=0b0620&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Mr-N1ck&label=PROFILE+VIEWS&color=ff1e38&labelColor=080406&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/whoami.svg" width="100%" alt="Prince Gaur (MR-N1CK) — India. Focus: Web application security & VAPT (OWASP Top 10), Digital forensics & network traffic analysis, Python, Bash, and Linux security tooling. Approach: Observe → Investigate → Build → Improve." />
+  <img src="./assets/whoami.svg" width="100%" alt="Prince Gaur (MR-N1CK) — India. Focus: Web application security & VAPT (OWASP Top 10), Digital forensics & network traffic analysis, Offensive & defensive tooling (Python, Bash, Linux). Approach: Observe → Investigate → Build → Improve." />
 </p>
 
 <p align="center">
@@ -42,16 +42,16 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/OWASP_TOP_10-FF2E97?style=flat-square&logo=owasp&logoColor=white" alt="OWASP Top 10" />
-  <img src="https://img.shields.io/badge/BURP_SUITE-FF7B00?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/NMAP-00BBF9?style=flat-square&logo=nmap&logoColor=0B0620" alt="Nmap" />
-  <img src="https://img.shields.io/badge/WIRESHARK-00F5D4?style=flat-square&logo=wireshark&logoColor=0B0620" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/METASPLOIT-9D4EDD?style=flat-square&logo=metasploit&logoColor=white" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/PYTHON-3A86FF?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/BASH-00E676?style=flat-square&logo=gnubash&logoColor=0B0620" alt="Bash" />
-  <img src="https://img.shields.io/badge/KALI_LINUX-00F5D4?style=flat-square&logo=kalilinux&logoColor=0B0620" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/LINUX-FFBE0B?style=flat-square&logo=linux&logoColor=0B0620" alt="Linux" />
-  <img src="https://img.shields.io/badge/GIT-FF2E97?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/OWASP_TOP_10-FF1E38?style=flat-square&logo=owasp&logoColor=white" alt="OWASP Top 10" />
+  <img src="https://img.shields.io/badge/BURP_SUITE-080406?style=flat-square&logo=burpsuite&logoColor=FF1E38" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/NMAP-DC143C?style=flat-square&logo=nmap&logoColor=white" alt="Nmap" />
+  <img src="https://img.shields.io/badge/WIRESHARK-FFFFFF?style=flat-square&logo=wireshark&logoColor=080406" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/METASPLOIT-990F22?style=flat-square&logo=metasploit&logoColor=white" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/PYTHON-080406?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python" />
+  <img src="https://img.shields.io/badge/BASH-FF1E38?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/KALI_LINUX-FFFFFF?style=flat-square&logo=kalilinux&logoColor=080406" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/LINUX-DC143C?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
+  <img src="https://img.shields.io/badge/GIT-080406?style=flat-square&logo=git&logoColor=FF1E38" alt="Git" />
 </p>
 
 <p align="center">
@@ -90,9 +90,9 @@
 </p>
 
 <p align="center">
-  <a href="mailto:princegaur00001@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-princegaur00001%40gmail.com-FF2E97?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B0620" alt="Email me" /></a>
-  <a href="https://www.linkedin.com/in/mr-n1ck/"><img src="https://img.shields.io/badge/LINKEDIN-%2Fin%2Fmr--n1ck-00F5D4?style=for-the-badge&logo=linkedin&logoColor=0B0620&labelColor=0B0620" alt="LinkedIn" /></a>
-  <a href="https://github.com/MR-N1CK"><img src="https://img.shields.io/badge/GITHUB-%40MR--N1CK-FFBE0B?style=for-the-badge&logo=github&logoColor=0B0620&labelColor=0B0620" alt="GitHub" /></a>
+  <a href="mailto:princegaur00001@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-princegaur00001%40gmail.com-FF1E38?style=for-the-badge&logo=gmail&logoColor=white&labelColor=080406" alt="Email me" /></a>
+  <a href="https://www.linkedin.com/in/mr-n1ck/"><img src="https://img.shields.io/badge/LINKEDIN-%2Fin%2Fmr--n1ck-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=FF1E38&labelColor=080406" alt="LinkedIn" /></a>
+  <a href="https://github.com/MR-N1CK"><img src="https://img.shields.io/badge/GITHUB-%40MR--N1CK-DC143C?style=for-the-badge&logo=github&logoColor=white&labelColor=080406" alt="GitHub" /></a>
 </p>
 
 <p align="center">
